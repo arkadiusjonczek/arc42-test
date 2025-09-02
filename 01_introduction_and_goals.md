@@ -1,34 +1,12 @@
-# Einführung und Ziele
+# Introduction and Goals
 
-## Aufgabenstellung
+## Requirements Overview
 
-## Qualitätsziele
+## Quality Goals
 
-## Stakeholder
+## Stakeholders
 
-<table>
-<colgroup>
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Rolle</th>
-<th style="text-align: left;">Kontakt</th>
-<th style="text-align: left;">Erwartungshaltung</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><p><em>&lt;Rolle-1&gt;</em></p></td>
-<td style="text-align: left;"><p><em>&lt;Kontakt-1&gt;</em></p></td>
-<td style="text-align: left;"><p><em>&lt;Erwartung-1&gt;</em></p></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><p><em>&lt;Rolle-2&gt;</em></p></td>
-<td style="text-align: left;"><p><em>&lt;Kontakt-2&gt;</em></p></td>
-<td style="text-align: left;"><p><em>&lt;Erwartung-2&gt;</em></p></td>
-</tr>
-</tbody>
-</table>
+| Role/Name   | Contact        | Expectations       |
+|-------------|----------------|--------------------|
+| *\<Role-1>* | *\<Contact-1>* | *\<Expectation-1>* |
+| *\<Role-2>* | *\<Contact-2>* | *\<Expectation-2>* |

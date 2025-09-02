@@ -1,1 +1,1 @@
-# Risiken und technische Schulden
+# Risks and Technical Debts

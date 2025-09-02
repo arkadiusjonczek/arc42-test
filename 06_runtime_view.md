@@ -1,16 +1,14 @@
-# Laufzeitsicht
+# Runtime View
 
-## *&lt;Bezeichnung Laufzeitszenario 1>*
+## \<Runtime Scenario 1>
 
--   &lt;hier Laufzeitdiagramm oder Ablaufbeschreibung einfügen>
+-   *\<insert runtime diagram or textual description of the scenario>*
 
--   &lt;hier Besonderheiten bei dem Zusammenspiel der Bausteine in
-    diesem Szenario erläutern>
+-   *\<insert description of the notable aspects of the interactions
+    between the building block instances depicted in this diagram.>*
 
-## *&lt;Bezeichnung Laufzeitszenario 2>*
+## \<Runtime Scenario 2>
 
-…
+## …
 
-## *&lt;Bezeichnung Laufzeitszenario n>*
-
-…
+## \<Runtime Scenario n>

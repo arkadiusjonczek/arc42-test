@@ -1,15 +1,15 @@
-# Querschnittliche Konzepte
+# Cross-cutting Concepts
 
-## *&lt;Konzept 1>*
+## *\<Concept 1>*
 
-*&lt;Erklärung>*
+*\<explanation>*
 
-## *&lt;Konzept 2>*
+## *\<Concept 2>*
 
-*&lt;Erklärung>*
+*\<explanation>*
 
 …
 
-## *&lt;Konzept n>*
+## *\<Concept n>*
 
-*&lt;Erklärung>*
+*\<explanation>*

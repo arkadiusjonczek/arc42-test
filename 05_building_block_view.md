@@ -1,72 +1,72 @@
-# Bausteinsicht
+# Building Block View
 
-## Whitebox Gesamtsystem
+## Whitebox Overall System
 
-***&lt;Übersichtsdiagramm>***
+***\<Overview Diagram>***
 
-Begründung  
-*&lt;Erläuternder Text>*
+Motivation  
+*\<text explanation>*
 
-Enthaltene Bausteine  
-*&lt;Beschreibung der enthaltenen Bausteine (Blackboxen)>*
+Contained Building Blocks  
+*\<Description of contained building block (black boxes)>*
 
-Wichtige Schnittstellen  
-*&lt;Beschreibung wichtiger Schnittstellen>*
+Important Interfaces  
+*\<Description of important interfaces>*
 
-### &lt;Name Blackbox 1>
+### \<Name black box 1>
 
-*&lt;Zweck/Verantwortung>*
+*\<Purpose/Responsibility>*
 
-*&lt;Schnittstelle(n)>*
+*\<Interface(s)>*
 
-*&lt;(Optional) Qualitäts-/Leistungsmerkmale>*
+*\<(Optional) Quality/Performance Characteristics>*
 
-*&lt;(Optional) Ablageort/Datei(en)>*
+*\<(Optional) Directory/File Location>*
 
-*&lt;(Optional) Erfüllte Anforderungen>*
+*\<(Optional) Fulfilled Requirements>*
 
-*&lt;(optional) Offene Punkte/Probleme/Risiken>*
+*\<(optional) Open Issues/Problems/Risks>*
 
-### &lt;Name Blackbox 2>
+### \<Name black box 2>
 
-*&lt;Blackbox-Template>*
+*\<black box template>*
 
-### &lt;Name Blackbox n>
+### \<Name black box n>
 
-*&lt;Blackbox-Template>*
+*\<black box template>*
 
-### &lt;Name Schnittstelle 1>
-
-…
-
-### &lt;Name Schnittstelle m>
-
-## Ebene 2
-
-### Whitebox *&lt;Baustein 1>*
-
-*&lt;Whitebox-Template>*
-
-### Whitebox *&lt;Baustein 2>*
-
-*&lt;Whitebox-Template>*
+### \<Name interface 1>
 
 …
 
-### Whitebox *&lt;Baustein m>*
+### \<Name interface m>
 
-*&lt;Whitebox-Template>*
+## Level 2
 
-## Ebene 3
+### White Box *\<building block 1>*
 
-### Whitebox &lt;\_Baustein x.1\_&gt;
+*\<white box template>*
 
-*&lt;Whitebox-Template>*
+### White Box *\<building block 2>*
 
-### Whitebox &lt;\_Baustein x.2\_&gt;
+*\<white box template>*
 
-*&lt;Whitebox-Template>*
+…
 
-### Whitebox &lt;\_Baustein y.1\_&gt;
+### White Box *\<building block m>*
 
-*&lt;Whitebox-Template>*
+*\<white box template>*
+
+## Level 3
+
+### White Box \<\_building block x.1\_\>
+
+*\<white box template>*
+
+### White Box \<\_building block x.2\_\>
+
+*\<white box template>*
+
+### White Box \<\_building block y.1\_\>
+
+*\<white box template>*

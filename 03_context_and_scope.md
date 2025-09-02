@@ -1,15 +1,15 @@
-# Kontextabgrenzung
+# Context and Scope
 
-## Fachlicher Kontext
+## Business Context
 
-**&lt;Diagramm und/oder Tabelle>**
+**\<Diagram or Table>**
 
-**&lt;optional: Erläuterung der externen fachlichen Schnittstellen>**
+**\<optionally: Explanation of external domain interfaces>**
 
-## Technischer Kontext
+## Technical Context
 
-**&lt;Diagramm oder Tabelle>**
+**\<Diagram or Table>**
 
-**&lt;optional: Erläuterung der externen technischen Schnittstellen>**
+**\<optionally: Explanation of technical interfaces>**
 
-**&lt;Mapping fachliche auf technische Schnittstellen>**
+**\<Mapping Input/Output to Channels>**

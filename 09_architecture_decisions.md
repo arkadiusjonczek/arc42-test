@@ -1,1 +1,1 @@
-# Architekturentscheidungen
+# Architecture Decisions

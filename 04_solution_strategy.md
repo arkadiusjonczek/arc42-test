@@ -1,1 +1,1 @@
-# Lösungsstrategie
+# Solution Strategy

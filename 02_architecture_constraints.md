@@ -1,1 +1,1 @@
-# Randbedingungen
+# Architecture Constraints

@@ -1,30 +1,30 @@
-# Verteilungssicht
+# Deployment View
 
-## Infrastruktur Ebene 1
+## Infrastructure Level 1
 
-***&lt;Übersichtsdiagramm>***
+***\<Overview Diagram>***
 
-Begründung  
-*&lt;Erläuternder Text>*
+Motivation  
+*\<explanation in text form>*
 
-Qualitäts- und/oder Leistungsmerkmale  
-*&lt;Erläuternder Text>*
+Quality and/or Performance Features  
+*\<explanation in text form>*
 
-Zuordnung von Bausteinen zu Infrastruktur  
-*&lt;Beschreibung der Zuordnung>*
+Mapping of Building Blocks to Infrastructure  
+*\<description of the mapping>*
 
-## Infrastruktur Ebene 2
+## Infrastructure Level 2
 
-### *&lt;Infrastrukturelement 1>*
+### *\<Infrastructure Element 1>*
 
-*&lt;Diagramm + Erläuterungen>*
+*\<diagram + explanation>*
 
-### *&lt;Infrastrukturelement 2>*
+### *\<Infrastructure Element 2>*
 
-*&lt;Diagramm + Erläuterungen>*
+*\<diagram + explanation>*
 
 …
 
-### *&lt;Infrastrukturelement n>*
+### *\<Infrastructure Element n>*
 
-*&lt;Diagramm + Erläuterungen>*
+*\<diagram + explanation>*

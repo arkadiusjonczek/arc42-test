@@ -1,951 +1,1080 @@
 # 
 
-**Über arc42**
+**About arc42**
 
-arc42, das Template zur Dokumentation von Software- und
-Systemarchitekturen.
+arc42, the template for documentation of software and system
+architecture.
 
-Template Version 8.2 DE. (basiert auf AsciiDoc Version), Januar 2023
+Template Version 8.2 EN. (based upon AsciiDoc version), January 2023
 
 Created, maintained and © by Dr. Peter Hruschka, Dr. Gernot Starke and
-contributors. Siehe <https://arc42.org>.
+contributors. See <https://arc42.org>.
 
-Diese Version des Templates enthält Hilfen und Erläuterungen. Sie dient
-der Einarbeitung in arc42 sowie dem Verständnis der Konzepte. Für die
-Dokumentation eigener System verwenden Sie besser die *plain* Version.
+<div class="note">
 
-# Einführung und Ziele
+This version of the template contains some help and explanations. It is
+used for familiarization with arc42 and the understanding of the
+concepts. For documentation of your own system you use better the
+*plain* version.
 
-Beschreibt die wesentlichen Anforderungen und treibenden Kräfte, die bei
-der Umsetzung der Softwarearchitektur und Entwicklung des Systems
-berücksichtigt werden müssen.
+</div>
 
-Dazu gehören:
+# Introduction and Goals
 
--   zugrunde liegende Geschäftsziele,
+Describes the relevant requirements and the driving forces that software
+architects and development team must consider. These include
 
--   wesentliche Aufgabenstellungen,
+-   underlying business goals,
 
--   wesentliche funktionale Anforderungen,
+-   essential features,
 
--   Qualitätsziele für die Architektur und
+-   essential functional requirements,
 
--   relevante Stakeholder und deren Erwartungshaltung.
+-   quality goals for the architecture and
 
-## Aufgabenstellung
+-   relevant stakeholders and their expectations
 
-**Inhalt**
+## Requirements Overview
 
-Kurzbeschreibung der fachlichen Aufgabenstellung, treibenden Kräfte,
-Extrakt (oder Abstract) der Anforderungen. Verweis auf (hoffentlich
-vorliegende) Anforderungsdokumente (mit Versionsbezeichnungen und
-Ablageorten).
+<div class="formalpara-title">
 
-**Motivation**
+**Contents**
 
-Aus Sicht der späteren Nutzung ist die Unterstützung einer fachlichen
-Aufgabe oder Verbesserung der Qualität der eigentliche Beweggrund, ein
-neues System zu schaffen oder ein bestehendes zu modifizieren.
+</div>
 
-**Form**
+Short description of the functional requirements, driving forces,
+extract (or abstract) of requirements. Link to (hopefully existing)
+requirements documents (with version number and information where to
+find it).
 
-Kurze textuelle Beschreibung, eventuell in tabellarischer Use-Case Form.
-Sofern vorhanden, sollte die Aufgabenstellung Verweise auf die
-entsprechenden Anforderungsdokumente enthalten.
-
-Halten Sie diese Auszüge so knapp wie möglich und wägen Sie Lesbarkeit
-und Redundanzfreiheit gegeneinander ab.
-
-Siehe [Anforderungen und Ziele](https://docs.arc42.org/section-1/) in
-der online-Dokumentation (auf Englisch!).
-
-## Qualitätsziele
-
-**Inhalt**
-
-Die Top-3 bis Top-5 der Qualitätsanforderungen für die Architektur,
-deren Erfüllung oder Einhaltung den maßgeblichen Stakeholdern besonders
-wichtig sind. Gemeint sind hier wirklich Qualitätsziele, die nicht
-unbedingt mit den Zielen des Projekts übereinstimmen. Beachten Sie den
-Unterschied.
-
-Hier ein Überblick möglicher Themen (basierend auf dem ISO 25010
-Standard):
-
-![Kategorien von
-Qualitätsanforderungen](images/01_2_iso-25010-topics-DE.drawio.png)
+<div class="formalpara-title">
 
 **Motivation**
 
-Weil Qualitätsziele grundlegende Architekturentscheidungen oft
-maßgeblich beeinflussen, sollten Sie die für Ihre Stakeholder relevanten
-Qualitätsziele kennen, möglichst konkret und operationalisierbar.
+</div>
+
+From the point of view of the end users a system is created or modified
+to improve support of a business activity and/or improve the quality.
+
+<div class="formalpara-title">
 
 **Form**
 
-Tabellarische Darstellung der Qualitätsziele mit möglichst konkreten
-Szenarien, geordnet nach Prioritäten.
+</div>
 
-## Stakeholder
+Short textual description, probably in tabular use-case format. If
+requirements documents exist this overview should refer to these
+documents.
 
-**Inhalt**
+Keep these excerpts as short as possible. Balance readability of this
+document with potential redundancy w.r.t to requirements documents.
 
-Expliziter Überblick über die Stakeholder des Systems – über alle
-Personen, Rollen oder Organisationen –, die
+See [Introduction and Goals](https://docs.arc42.org/section-1/) in the
+arc42 documentation.
 
--   die Architektur kennen sollten oder
+## Quality Goals
 
--   von der Architektur überzeugt werden müssen,
+<div class="formalpara-title">
 
--   mit der Architektur oder dem Code arbeiten (z.B. Schnittstellen
-    nutzen),
+**Contents**
 
--   die Dokumentation der Architektur für ihre eigene Arbeit benötigen,
+</div>
 
--   Entscheidungen über das System und dessen Entwicklung treffen.
+The top three (max five) quality goals for the architecture whose
+fulfillment is of highest importance to the major stakeholders. We
+really mean quality goals for the architecture. Don’t confuse them with
+project goals. They are not necessarily identical.
+
+Consider this overview of potential topics (based upon the ISO 25010
+standard):
+
+![Categories of Quality
+Requirements](images/01_2_iso-25010-topics-EN.drawio.png)
+
+<div class="formalpara-title">
 
 **Motivation**
 
-Sie sollten die Projektbeteiligten und -betroffenen kennen, sonst
-erleben Sie später im Entwicklungsprozess Überraschungen. Diese
-Stakeholder bestimmen unter anderem Umfang und Detaillierungsgrad der
-von Ihnen zu leistenden Arbeit und Ergebnisse.
+</div>
+
+You should know the quality goals of your most important stakeholders,
+since they will influence fundamental architectural decisions. Make sure
+to be very concrete about these qualities, avoid buzzwords. If you as an
+architect do not know how the quality of your work will be judged…
+
+<div class="formalpara-title">
 
 **Form**
 
-Tabelle mit Rollen- oder Personennamen, sowie deren Erwartungshaltung
-bezüglich der Architektur und deren Dokumentation.
+</div>
 
-<table>
-<colgroup>
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Rolle</th>
-<th style="text-align: left;">Kontakt</th>
-<th style="text-align: left;">Erwartungshaltung</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><p><em>&lt;Rolle-1&gt;</em></p></td>
-<td style="text-align: left;"><p><em>&lt;Kontakt-1&gt;</em></p></td>
-<td style="text-align: left;"><p><em>&lt;Erwartung-1&gt;</em></p></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><p><em>&lt;Rolle-2&gt;</em></p></td>
-<td style="text-align: left;"><p><em>&lt;Kontakt-2&gt;</em></p></td>
-<td style="text-align: left;"><p><em>&lt;Erwartung-2&gt;</em></p></td>
-</tr>
-</tbody>
-</table>
+A table with quality goals and concrete scenarios, ordered by priorities
 
-# Randbedingungen
+## Stakeholders
 
-**Inhalt**
+<div class="formalpara-title">
 
-Randbedingungen und Vorgaben, die ihre Freiheiten bezüglich Entwurf,
-Implementierung oder Ihres Entwicklungsprozesses einschränken. Diese
-Randbedingungen gelten manchmal organisations- oder firmenweit über die
-Grenzen einzelner Systeme hinweg.
+**Contents**
+
+</div>
+
+Explicit overview of stakeholders of the system, i.e. all person, roles
+or organizations that
+
+-   should know the architecture
+
+-   have to be convinced of the architecture
+
+-   have to work with the architecture or with code
+
+-   need the documentation of the architecture for their work
+
+-   have to come up with decisions about the system or its development
+
+<div class="formalpara-title">
 
 **Motivation**
 
-Für eine tragfähige Architektur sollten Sie genau wissen, wo Ihre
-Freiheitsgrade bezüglich der Entwurfsentscheidungen liegen und wo Sie
-Randbedingungen beachten müssen. Sie können Randbedingungen vielleicht
-noch verhandeln, zunächst sind sie aber da.
+</div>
+
+You should know all parties involved in development of the system or
+affected by the system. Otherwise, you may get nasty surprises later in
+the development process. These stakeholders determine the extent and the
+level of detail of your work and its results.
+
+<div class="formalpara-title">
 
 **Form**
 
-Einfache Tabellen der Randbedingungen mit Erläuterungen. Bei Bedarf
-unterscheiden Sie technische, organisatorische und politische
-Randbedingungen oder übergreifende Konventionen (beispielsweise
-Programmier- oder Versionierungsrichtlinien, Dokumentations- oder
-Namenskonvention).
+</div>
 
-Siehe [Randbedingungen](https://docs.arc42.org/section-2/) in der
-online-Dokumentation (auf Englisch!).
+Table with role names, person names, and their expectations with respect
+to the architecture and its documentation.
 
-# Kontextabgrenzung
+| Role/Name   | Contact        | Expectations       |
+|-------------|----------------|--------------------|
+| *\<Role-1>* | *\<Contact-1>* | *\<Expectation-1>* |
+| *\<Role-2>* | *\<Contact-2>* | *\<Expectation-2>* |
 
-**Inhalt**
+# Architecture Constraints
 
-Die Kontextabgrenzung grenzt das System gegen alle Kommunikationspartner
-(Nachbarsysteme und Benutzerrollen) ab. Sie legt damit die externen
-Schnittstellen fest und zeigt damit auch die Verantwortlichkeit (scope)
-Ihres Systems: Welche Verantwortung trägt das System und welche
-Verantwortung übernehmen die Nachbarsysteme?
+<div class="formalpara-title">
 
-Differenzieren Sie fachlichen (Ein- und Ausgaben) und technischen
-Kontext (Kanäle, Protokolle, Hardware), falls nötig.
+**Contents**
+
+</div>
+
+Any requirement that constraints software architects in their freedom of
+design and implementation decisions or decision about the development
+process. These constraints sometimes go beyond individual systems and
+are valid for whole organizations and companies.
+
+<div class="formalpara-title">
 
 **Motivation**
 
-Die fachlichen und technischen Schnittstellen zur Kommunikation gehören
-zu den kritischsten Aspekten eines Systems. Stellen Sie sicher, dass Sie
-diese komplett verstanden haben.
+</div>
+
+Architects should know exactly where they are free in their design
+decisions and where they must adhere to constraints. Constraints must
+always be dealt with; they may be negotiable, though.
+
+<div class="formalpara-title">
 
 **Form**
 
-Verschiedene Optionen:
+</div>
 
--   Diverse Kontextdiagramme
+Simple tables of constraints with explanations. If needed you can
+subdivide them into technical constraints, organizational and political
+constraints and conventions (e.g. programming or versioning guidelines,
+documentation or naming conventions)
 
--   Listen von Kommunikationsbeziehungen mit deren Schnittstellen
+See [Architecture Constraints](https://docs.arc42.org/section-2/) in the
+arc42 documentation.
 
-Siehe [Kontextabgrenzung](https://docs.arc42.org/section-3/) in der
-online-Dokumentation (auf Englisch!).
+# Context and Scope
 
-## Fachlicher Kontext
+<div class="formalpara-title">
 
-**Inhalt**
+**Contents**
 
-Festlegung **aller** Kommunikationsbeziehungen (Nutzer, IT-Systeme, …)
-mit Erklärung der fachlichen Ein- und Ausgabedaten oder Schnittstellen.
-Zusätzlich (bei Bedarf) fachliche Datenformate oder Protokolle der
-Kommunikation mit den Nachbarsystemen.
+</div>
+
+Context and scope - as the name suggests - delimits your system (i.e.
+your scope) from all its communication partners (neighboring systems and
+users, i.e. the context of your system). It thereby specifies the
+external interfaces.
+
+If necessary, differentiate the business context (domain specific inputs
+and outputs) from the technical context (channels, protocols, hardware).
+
+<div class="formalpara-title">
 
 **Motivation**
 
-Alle Beteiligten müssen verstehen, welche fachlichen Informationen mit
-der Umwelt ausgetauscht werden.
+</div>
+
+The domain interfaces and technical interfaces to communication partners
+are among your system’s most critical aspects. Make sure that you
+completely understand them.
+
+<div class="formalpara-title">
 
 **Form**
 
-Alle Diagrammarten, die das System als Blackbox darstellen und die
-fachlichen Schnittstellen zu den Nachbarsystemen beschreiben.
+</div>
 
-Alternativ oder ergänzend können Sie eine Tabelle verwenden. Der Titel
-gibt den Namen Ihres Systems wieder; die drei Spalten sind:
-Kommunikationsbeziehung, Eingabe, Ausgabe.
+Various options:
 
-**&lt;Diagramm und/oder Tabelle>**
+-   Context diagrams
 
-**&lt;optional: Erläuterung der externen fachlichen Schnittstellen>**
+-   Lists of communication partners and their interfaces.
 
-## Technischer Kontext
+See [Context and Scope](https://docs.arc42.org/section-3/) in the arc42
+documentation.
 
-**Inhalt**
+## Business Context
 
-Technische Schnittstellen (Kanäle, Übertragungsmedien) zwischen dem
-System und seiner Umwelt. Zusätzlich eine Erklärung (*mapping*), welche
-fachlichen Ein- und Ausgaben über welche technischen Kanäle fließen.
+<div class="formalpara-title">
+
+**Contents**
+
+</div>
+
+Specification of **all** communication partners (users, IT-systems, …)
+with explanations of domain specific inputs and outputs or interfaces.
+Optionally you can add domain specific formats or communication
+protocols.
+
+<div class="formalpara-title">
 
 **Motivation**
 
-Viele Stakeholder treffen Architekturentscheidungen auf Basis der
-technischen Schnittstellen des Systems zu seinem Kontext.
+</div>
 
-Insbesondere bei der Entwicklung von Infrastruktur oder Hardware sind
-diese technischen Schnittstellen durchaus entscheidend.
+All stakeholders should understand which data are exchanged with the
+environment of the system.
+
+<div class="formalpara-title">
 
 **Form**
 
-Beispielsweise UML Deployment-Diagramme mit den Kanälen zu
-Nachbarsystemen, begleitet von einer Tabelle, die Kanäle auf
-Ein-/Ausgaben abbildet.
+</div>
 
-**&lt;Diagramm oder Tabelle>**
+All kinds of diagrams that show the system as a black box and specify
+the domain interfaces to communication partners.
 
-**&lt;optional: Erläuterung der externen technischen Schnittstellen>**
+Alternatively (or additionally) you can use a table. The title of the
+table is the name of your system, the three columns contain the name of
+the communication partner, the inputs, and the outputs.
 
-**&lt;Mapping fachliche auf technische Schnittstellen>**
+**\<Diagram or Table>**
 
-# Lösungsstrategie
+**\<optionally: Explanation of external domain interfaces>**
 
-**Inhalt**
+## Technical Context
 
-Kurzer Überblick über die grundlegenden Entscheidungen und
-Lösungsansätze, die Entwurf und Implementierung des Systems prägen.
-Hierzu gehören:
+<div class="formalpara-title">
 
--   Technologieentscheidungen
+**Contents**
 
--   Entscheidungen über die Top-Level-Zerlegung des Systems,
-    beispielsweise die Verwendung gesamthaft prägender Entwurfs- oder
-    Architekturmuster,
+</div>
 
--   Entscheidungen zur Erreichung der wichtigsten Qualitätsanforderungen
-    sowie
+Technical interfaces (channels and transmission media) linking your
+system to its environment. In addition a mapping of domain specific
+input/output to the channels, i.e. an explanation which I/O uses which
+channel.
 
--   relevante organisatorische Entscheidungen, beispielsweise für
-    bestimmte Entwicklungsprozesse oder Delegation bestimmter Aufgaben
-    an andere Stakeholder.
+<div class="formalpara-title">
 
 **Motivation**
 
-Diese wichtigen Entscheidungen bilden wesentliche „Eckpfeiler“ der
-Architektur. Von ihnen hängen viele weitere Entscheidungen oder
-Implementierungsregeln ab.
+</div>
+
+Many stakeholders make architectural decision based on the technical
+interfaces between the system and its context. Especially infrastructure
+or hardware designers decide these technical interfaces.
+
+<div class="formalpara-title">
 
 **Form**
 
-Fassen Sie die zentralen Entwurfsentscheidungen **kurz** zusammen.
-Motivieren Sie, ausgehend von Aufgabenstellung, Qualitätszielen und
-Randbedingungen, was Sie entschieden haben und warum Sie so entschieden
-haben. Vermeiden Sie redundante Beschreibungen und verweisen Sie eher
-auf weitere Ausführungen in Folgeabschnitten.
+</div>
 
-Siehe [Lösungsstrategie](https://docs.arc42.org/section-4/) in der
-online-Dokumentation (auf Englisch!).
+E.g. UML deployment diagram describing channels to neighboring systems,
+together with a mapping table showing the relationships between channels
+and input/output.
 
-# Bausteinsicht
+**\<Diagram or Table>**
 
-**Inhalt**
+**\<optionally: Explanation of technical interfaces>**
 
-Die Bausteinsicht zeigt die statische Zerlegung des Systems in Bausteine
-(Module, Komponenten, Subsysteme, Klassen, Schnittstellen, Pakete,
-Bibliotheken, Frameworks, Schichten, Partitionen, Tiers, Funktionen,
-Makros, Operationen, Datenstrukturen, …) sowie deren Abhängigkeiten
-(Beziehungen, Assoziationen, …)
+**\<Mapping Input/Output to Channels>**
 
-Diese Sicht sollte in jeder Architekturdokumentation vorhanden sein. In
-der Analogie zum Hausbau bildet die Bausteinsicht den *Grundrissplan*.
+# Solution Strategy
+
+<div class="formalpara-title">
+
+**Contents**
+
+</div>
+
+A short summary and explanation of the fundamental decisions and
+solution strategies, that shape system architecture. It includes
+
+-   technology decisions
+
+-   decisions about the top-level decomposition of the system, e.g.
+    usage of an architectural pattern or design pattern
+
+-   decisions on how to achieve key quality goals
+
+-   relevant organizational decisions, e.g. selecting a development
+    process or delegating certain tasks to third parties.
+
+<div class="formalpara-title">
 
 **Motivation**
 
-Behalten Sie den Überblick über den Quellcode, indem Sie die statische
-Struktur des Systems durch Abstraktion verständlich machen.
+</div>
 
-Damit ermöglichen Sie Kommunikation auf abstrakterer Ebene, ohne zu
-viele Implementierungsdetails offenlegen zu müssen.
+These decisions form the cornerstones for your architecture. They are
+the foundation for many other detailed decisions or implementation
+rules.
+
+<div class="formalpara-title">
 
 **Form**
 
-Die Bausteinsicht ist eine hierarchische Sammlung von Blackboxen und
-Whiteboxen (siehe Abbildung unten) und deren Beschreibungen.
+</div>
 
-![Hierarchie in der Bausteinsicht](images/05_building_blocks-DE.png)
+Keep the explanations of such key decisions short.
 
-**Ebene 1** ist die Whitebox-Beschreibung des Gesamtsystems, zusammen
-mit Blackbox-Beschreibungen der darin enthaltenen Bausteine.
+Motivate what was decided and why it was decided that way, based upon
+problem statement, quality goals and key constraints. Refer to details
+in the following sections.
 
-**Ebene 2** zoomt in einige Bausteine der Ebene 1 hinein. Sie enthält
-somit die Whitebox-Beschreibungen ausgewählter Bausteine der Ebene 1,
-jeweils zusammen mit Blackbox-Beschreibungen darin enthaltener
-Bausteine.
+See [Solution Strategy](https://docs.arc42.org/section-4/) in the arc42
+documentation.
 
-**Ebene 3** zoomt in einige Bausteine der Ebene 2 hinein, usw.
+# Building Block View
 
-Siehe [Bausteinsicht](https://docs.arc42.org/section-5/) in der
-online-Dokumentation (auf Englisch!).
+<div class="formalpara-title">
 
-## Whitebox Gesamtsystem
+**Content**
 
-An dieser Stelle beschreiben Sie die Zerlegung des Gesamtsystems anhand
-des nachfolgenden Whitebox-Templates. Dieses enthält:
+</div>
 
--   Ein Übersichtsdiagramm
+The building block view shows the static decomposition of the system
+into building blocks (modules, components, subsystems, classes,
+interfaces, packages, libraries, frameworks, layers, partitions, tiers,
+functions, macros, operations, data structures, …) as well as their
+dependencies (relationships, associations, …)
 
--   die Begründung dieser Zerlegung
+This view is mandatory for every architecture documentation. In analogy
+to a house this is the *floor plan*.
 
--   Blackbox-Beschreibungen der hier enthaltenen Bausteine. Dafür haben
-    Sie verschiedene Optionen:
+<div class="formalpara-title">
 
-    -   in *einer* Tabelle, gibt einen kurzen und pragmatischen
-        Überblick über die enthaltenen Bausteine sowie deren
-        Schnittstellen.
+**Motivation**
 
-    -   als Liste von Blackbox-Beschreibungen der Bausteine, gemäß dem
-        Blackbox-Template (siehe unten). Diese Liste können Sie, je nach
-        Werkzeug, etwa in Form von Unterkapiteln (Text), Unter-Seiten
-        (Wiki) oder geschachtelten Elementen (Modellierungswerkzeug)
-        darstellen.
+</div>
 
--   (optional:) wichtige Schnittstellen, die nicht bereits im
-    Blackbox-Template eines der Bausteine erläutert werden, aber für das
-    Verständnis der Whitebox von zentraler Bedeutung sind. Aufgrund der
-    vielfältigen Möglichkeiten oder Ausprägungen von Schnittstellen
-    geben wir hierzu kein weiteres Template vor. Im schlimmsten Fall
-    müssen Sie Syntax, Semantik, Protokolle, Fehlerverhalten,
-    Restriktionen, Versionen, Qualitätseigenschaften, notwendige
-    Kompatibilitäten und vieles mehr spezifizieren oder beschreiben. Im
-    besten Fall kommen Sie mit Beispielen oder einfachen Signaturen
-    zurecht.
+Maintain an overview of your source code by making its structure
+understandable through abstraction.
 
-***&lt;Übersichtsdiagramm>***
+This allows you to communicate with your stakeholder on an abstract
+level without disclosing implementation details.
 
-Begründung  
-*&lt;Erläuternder Text>*
+<div class="formalpara-title">
 
-Enthaltene Bausteine  
-*&lt;Beschreibung der enthaltenen Bausteine (Blackboxen)>*
+**Form**
 
-Wichtige Schnittstellen  
-*&lt;Beschreibung wichtiger Schnittstellen>*
+</div>
 
-Hier folgen jetzt Erläuterungen zu Blackboxen der Ebene 1.
+The building block view is a hierarchical collection of black boxes and
+white boxes (see figure below) and their descriptions.
 
-Falls Sie die tabellarische Beschreibung wählen, so werden Blackboxen
-darin nur mit Name und Verantwortung nach folgendem Muster beschrieben:
+![Hierarchy of building blocks](images/05_building_blocks-EN.png)
 
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 66%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;"><strong>Name</strong></th>
-<th style="text-align: left;"><strong>Verantwortung</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><p><em>&lt;Blackbox 1&gt;</em></p></td>
-<td style="text-align: left;"><p> <em>&lt;Text&gt;</em></p></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><p><em>&lt;Blackbox 2&gt;</em></p></td>
-<td style="text-align: left;"><p> <em>&lt;Text&gt;</em></p></td>
-</tr>
-</tbody>
-</table>
+**Level 1** is the white box description of the overall system together
+with black box descriptions of all contained building blocks.
 
-Falls Sie die ausführliche Liste von Blackbox-Beschreibungen wählen,
-beschreiben Sie jede wichtige Blackbox in einem eigenen
-Blackbox-Template. Dessen Überschrift ist jeweils der Namen dieser
-Blackbox.
+**Level 2** zooms into some building blocks of level 1. Thus it contains
+the white box description of selected building blocks of level 1,
+together with black box descriptions of their internal building blocks.
 
-### &lt;Name Blackbox 1>
+**Level 3** zooms into selected building blocks of level 2, and so on.
 
-Beschreiben Sie die &lt;Blackbox 1> anhand des folgenden
-Blackbox-Templates:
+See [Building Block View](https://docs.arc42.org/section-5/) in the
+arc42 documentation.
 
--   Zweck/Verantwortung
+## Whitebox Overall System
 
--   Schnittstelle(n), sofern diese nicht als eigenständige
-    Beschreibungen herausgezogen sind. Hierzu gehören eventuell auch
-    Qualitäts- und Leistungsmerkmale dieser Schnittstelle.
+Here you describe the decomposition of the overall system using the
+following white box template. It contains
 
--   (Optional) Qualitäts-/Leistungsmerkmale der Blackbox, beispielsweise
-    Verfügbarkeit, Laufzeitverhalten o. Ä.
+-   an overview diagram
 
--   (Optional) Ablageort/Datei(en)
+-   a motivation for the decomposition
 
--   (Optional) Erfüllte Anforderungen, falls Sie Traceability zu
-    Anforderungen benötigen.
+-   black box descriptions of the contained building blocks. For these
+    we offer you alternatives:
 
--   (Optional) Offene Punkte/Probleme/Risiken
+    -   use *one* table for a short and pragmatic overview of all
+        contained building blocks and their interfaces
 
-*&lt;Zweck/Verantwortung>*
+    -   use a list of black box descriptions of the building blocks
+        according to the black box template (see below). Depending on
+        your choice of tool this list could be sub-chapters (in text
+        files), sub-pages (in a Wiki) or nested elements (in a modeling
+        tool).
 
-*&lt;Schnittstelle(n)>*
+-   (optional:) important interfaces, that are not explained in the
+    black box templates of a building block, but are very important for
+    understanding the white box. Since there are so many ways to specify
+    interfaces why do not provide a specific template for them. In the
+    worst case you have to specify and describe syntax, semantics,
+    protocols, error handling, restrictions, versions, qualities,
+    necessary compatibilities and many things more. In the best case you
+    will get away with examples or simple signatures.
 
-*&lt;(Optional) Qualitäts-/Leistungsmerkmale>*
+***\<Overview Diagram>***
 
-*&lt;(Optional) Ablageort/Datei(en)>*
+Motivation  
+*\<text explanation>*
 
-*&lt;(Optional) Erfüllte Anforderungen>*
+Contained Building Blocks  
+*\<Description of contained building block (black boxes)>*
 
-*&lt;(optional) Offene Punkte/Probleme/Risiken>*
+Important Interfaces  
+*\<Description of important interfaces>*
 
-### &lt;Name Blackbox 2>
+Insert your explanations of black boxes from level 1:
 
-*&lt;Blackbox-Template>*
+If you use tabular form you will only describe your black boxes with
+name and responsibility according to the following schema:
 
-### &lt;Name Blackbox n>
+| **Name**         | **Responsibility** |
+|------------------|--------------------|
+| *\<black box 1>* |  *\<Text>*         |
+| *\<black box 2>* |  *\<Text>*         |
 
-*&lt;Blackbox-Template>*
+If you use a list of black box descriptions then you fill in a separate
+black box template for every important building block . Its headline is
+the name of the black box.
 
-### &lt;Name Schnittstelle 1>
+### \<Name black box 1>
+
+Here you describe \<black box 1> according the the following black box
+template:
+
+-   Purpose/Responsibility
+
+-   Interface(s), when they are not extracted as separate paragraphs.
+    This interfaces may include qualities and performance
+    characteristics.
+
+-   (Optional) Quality-/Performance characteristics of the black box,
+    e.g.availability, run time behavior, ….
+
+-   (Optional) directory/file location
+
+-   (Optional) Fulfilled requirements (if you need traceability to
+    requirements).
+
+-   (Optional) Open issues/problems/risks
+
+*\<Purpose/Responsibility>*
+
+*\<Interface(s)>*
+
+*\<(Optional) Quality/Performance Characteristics>*
+
+*\<(Optional) Directory/File Location>*
+
+*\<(Optional) Fulfilled Requirements>*
+
+*\<(optional) Open Issues/Problems/Risks>*
+
+### \<Name black box 2>
+
+*\<black box template>*
+
+### \<Name black box n>
+
+*\<black box template>*
+
+### \<Name interface 1>
 
 …
 
-### &lt;Name Schnittstelle m>
+### \<Name interface m>
 
-## Ebene 2
+## Level 2
 
-Beschreiben Sie den inneren Aufbau (einiger) Bausteine aus Ebene 1 als
-Whitebox.
+Here you can specify the inner structure of (some) building blocks from
+level 1 as white boxes.
 
-Welche Bausteine Ihres Systems Sie hier beschreiben, müssen Sie selbst
-entscheiden. Bitte stellen Sie dabei Relevanz vor Vollständigkeit.
-Skizzieren Sie wichtige, überraschende, riskante, komplexe oder
-besonders volatile Bausteine. Normale, einfache oder standardisierte
-Teile sollten Sie weglassen.
+You have to decide which building blocks of your system are important
+enough to justify such a detailed description. Please prefer relevance
+over completeness. Specify important, surprising, risky, complex or
+volatile building blocks. Leave out normal, simple, boring or
+standardized parts of your system
 
-### Whitebox *&lt;Baustein 1>*
+### White Box *\<building block 1>*
 
-…zeigt das Innenleben von *Baustein 1*.
+…describes the internal structure of *building block 1*.
 
-*&lt;Whitebox-Template>*
+*\<white box template>*
 
-### Whitebox *&lt;Baustein 2>*
+### White Box *\<building block 2>*
 
-*&lt;Whitebox-Template>*
+*\<white box template>*
 
 …
 
-### Whitebox *&lt;Baustein m>*
+### White Box *\<building block m>*
 
-*&lt;Whitebox-Template>*
+*\<white box template>*
 
-## Ebene 3
+## Level 3
 
-Beschreiben Sie den inneren Aufbau (einiger) Bausteine aus Ebene 2 als
-Whitebox.
+Here you can specify the inner structure of (some) building blocks from
+level 2 as white boxes.
 
-Bei tieferen Gliederungen der Architektur kopieren Sie diesen Teil von
-arc42 für die weiteren Ebenen.
+When you need more detailed levels of your architecture please copy this
+part of arc42 for additional levels.
 
-### Whitebox &lt;\_Baustein x.1\_&gt;
+### White Box \<\_building block x.1\_\>
 
-…zeigt das Innenleben von *Baustein x.1*.
+Specifies the internal structure of *building block x.1*.
 
-*&lt;Whitebox-Template>*
+*\<white box template>*
 
-### Whitebox &lt;\_Baustein x.2\_&gt;
+### White Box \<\_building block x.2\_\>
 
-*&lt;Whitebox-Template>*
+*\<white box template>*
 
-### Whitebox &lt;\_Baustein y.1\_&gt;
+### White Box \<\_building block y.1\_\>
 
-*&lt;Whitebox-Template>*
+*\<white box template>*
 
-# Laufzeitsicht
+# Runtime View
 
-**Inhalt**
+<div class="formalpara-title">
 
-Diese Sicht erklärt konkrete Abläufe und Beziehungen zwischen Bausteinen
-in Form von Szenarien aus den folgenden Bereichen:
+**Contents**
 
--   Wichtige Abläufe oder *Features*: Wie führen die Bausteine der
-    Architektur die wichtigsten Abläufe durch?
+</div>
 
--   Interaktionen an kritischen externen Schnittstellen: Wie arbeiten
-    Bausteine mit Nutzern und Nachbarsystemen zusammen?
+The runtime view describes concrete behavior and interactions of the
+system’s building blocks in form of scenarios from the following areas:
 
--   Betrieb und Administration: Inbetriebnahme, Start, Stop.
+-   important use cases or features: how do building blocks execute
+    them?
 
--   Fehler- und Ausnahmeszenarien
+-   interactions at critical external interfaces: how do building blocks
+    cooperate with users and neighboring systems?
 
-Anmerkung: Das Kriterium für die Auswahl der möglichen Szenarien (d.h.
-Abläufe) des Systems ist deren Architekturrelevanz. Es geht nicht darum,
-möglichst viele Abläufe darzustellen, sondern eine angemessene Auswahl
-zu dokumentieren.
+-   operation and administration: launch, start-up, stop
+
+-   error and exception scenarios
+
+Remark: The main criterion for the choice of possible scenarios
+(sequences, workflows) is their **architectural relevance**. It is
+**not** important to describe a large number of scenarios. You should
+rather document a representative selection.
+
+<div class="formalpara-title">
 
 **Motivation**
 
-Sie sollten verstehen, wie (Instanzen von) Bausteine(n) Ihres Systems
-ihre jeweiligen Aufgaben erfüllen und zur Laufzeit miteinander
-kommunizieren.
+</div>
 
-Nutzen Sie diese Szenarien in der Dokumentation hauptsächlich für eine
-verständlichere Kommunikation mit denjenigen Stakeholdern, die die
-statischen Modelle (z.B. Bausteinsicht, Verteilungssicht) weniger
-verständlich finden.
+You should understand how (instances of) building blocks of your system
+perform their job and communicate at runtime. You will mainly capture
+scenarios in your documentation to communicate your architecture to
+stakeholders that are less willing or able to read and understand the
+static models (building block view, deployment view).
+
+<div class="formalpara-title">
 
 **Form**
 
-Für die Beschreibung von Szenarien gibt es zahlreiche
-Ausdrucksmöglichkeiten. Nutzen Sie beispielsweise:
+</div>
 
--   Nummerierte Schrittfolgen oder Aufzählungen in Umgangssprache
+There are many notations for describing scenarios, e.g.
 
--   Aktivitäts- oder Flussdiagramme
+-   numbered list of steps (in natural language)
 
--   Sequenzdiagramme
+-   activity diagrams or flow charts
 
--   BPMN (Geschäftsprozessmodell und -notation) oder EPKs
-    (Ereignis-Prozessketten)
+-   sequence diagrams
 
--   Zustandsautomaten
+-   BPMN or EPCs (event process chains)
+
+-   state machines
 
 -   …
 
-Siehe [Laufzeitsicht](https://docs.arc42.org/section-6/) in der
-online-Dokumentation (auf Englisch!).
+See [Runtime View](https://docs.arc42.org/section-6/) in the arc42
+documentation.
 
-## *&lt;Bezeichnung Laufzeitszenario 1>*
+## \<Runtime Scenario 1>
 
--   &lt;hier Laufzeitdiagramm oder Ablaufbeschreibung einfügen>
+-   *\<insert runtime diagram or textual description of the scenario>*
 
--   &lt;hier Besonderheiten bei dem Zusammenspiel der Bausteine in
-    diesem Szenario erläutern>
+-   *\<insert description of the notable aspects of the interactions
+    between the building block instances depicted in this diagram.>*
 
-## *&lt;Bezeichnung Laufzeitszenario 2>*
+## \<Runtime Scenario 2>
 
-…
+## …
 
-## *&lt;Bezeichnung Laufzeitszenario n>*
+## \<Runtime Scenario n>
 
-…
+# Deployment View
 
-# Verteilungssicht
+<div class="formalpara-title">
 
-**Inhalt**
+**Content**
 
-Die Verteilungssicht beschreibt:
+</div>
 
-1.  die technische Infrastruktur, auf der Ihr System ausgeführt wird,
-    mit Infrastrukturelementen wie Standorten, Umgebungen, Rechnern,
-    Prozessoren, Kanälen und Netztopologien sowie sonstigen
-    Bestandteilen, und
+The deployment view describes:
 
-2.  die Abbildung von (Software-)Bausteinen auf diese Infrastruktur.
+1.  technical infrastructure used to execute your system, with
+    infrastructure elements like geographical locations, environments,
+    computers, processors, channels and net topologies as well as other
+    infrastructure elements and
 
-Häufig laufen Systeme in unterschiedlichen Umgebungen, beispielsweise
-Entwicklung-/Test- oder Produktionsumgebungen. In solchen Fällen sollten
-Sie alle relevanten Umgebungen aufzeigen.
+2.  mapping of (software) building blocks to that infrastructure
+    elements.
 
-Nutzen Sie die Verteilungssicht insbesondere dann, wenn Ihre Software
-auf mehr als einem Rechner, Prozessor, Server oder Container abläuft
-oder Sie Ihre Hardware sogar selbst konstruieren.
+Often systems are executed in different environments, e.g. development
+environment, test environment, production environment. In such cases you
+should document all relevant environments.
 
-Aus Softwaresicht genügt es, auf die Aspekte zu achten, die für die
-Softwareverteilung relevant sind. Insbesondere bei der
-Hardwareentwicklung kann es notwendig sein, die Infrastruktur mit
-beliebigen Details zu beschreiben.
+Especially document a deployment view if your software is executed as
+distributed system with more than one computer, processor, server or
+container or when you design and construct your own hardware processors
+and chips.
 
-**Motivation**
+From a software perspective it is sufficient to capture only those
+elements of an infrastructure that are needed to show a deployment of
+your building blocks. Hardware architects can go beyond that and
+describe an infrastructure to any level of detail they need to capture.
 
-Software läuft nicht ohne Infrastruktur. Diese zugrundeliegende
-Infrastruktur beeinflusst Ihr System und/oder querschnittliche
-Lösungskonzepte, daher müssen Sie diese Infrastruktur kennen.
-
-**Form**
-
-Das oberste Verteilungsdiagramm könnte bereits in Ihrem technischen
-Kontext enthalten sein, mit Ihrer Infrastruktur als EINE Blackbox. Jetzt
-zoomen Sie in diese Infrastruktur mit weiteren Verteilungsdiagrammen
-hinein:
-
--   Die UML stellt mit Verteilungsdiagrammen (Deployment diagrams) eine
-    Diagrammart zur Verfügung, um diese Sicht auszudrücken. Nutzen Sie
-    diese, evtl. auch geschachtelt, wenn Ihre Verteilungsstruktur es
-    verlangt.
-
--   Falls Ihre Infrastruktur-Stakeholder andere Diagrammarten
-    bevorzugen, die beispielsweise Prozessoren und Kanäle zeigen, sind
-    diese hier ebenfalls einsetzbar.
-
-Siehe [Verteilungssicht](https://docs.arc42.org/section-7/) in der
-online-Dokumentation (auf Englisch!).
-
-## Infrastruktur Ebene 1
-
-An dieser Stelle beschreiben Sie (als Kombination von Diagrammen mit
-Tabellen oder Texten):
-
--   die Verteilung des Gesamtsystems auf mehrere Standorte, Umgebungen,
-    Rechner, Prozessoren o. Ä., sowie die physischen Verbindungskanäle
-    zwischen diesen,
-
--   wichtige Begründungen für diese Verteilungsstruktur,
-
--   Qualitäts- und/oder Leistungsmerkmale dieser Infrastruktur,
-
--   Zuordnung von Softwareartefakten zu Bestandteilen der Infrastruktur
-
-Für mehrere Umgebungen oder alternative Deployments kopieren Sie diesen
-Teil von arc42 für alle wichtigen Umgebungen/Varianten.
-
-***&lt;Übersichtsdiagramm>***
-
-Begründung  
-*&lt;Erläuternder Text>*
-
-Qualitäts- und/oder Leistungsmerkmale  
-*&lt;Erläuternder Text>*
-
-Zuordnung von Bausteinen zu Infrastruktur  
-*&lt;Beschreibung der Zuordnung>*
-
-## Infrastruktur Ebene 2
-
-An dieser Stelle können Sie den inneren Aufbau (einiger)
-Infrastrukturelemente aus Ebene 1 beschreiben.
-
-Für jedes Infrastrukturelement kopieren Sie die Struktur aus Ebene 1.
-
-### *&lt;Infrastrukturelement 1>*
-
-*&lt;Diagramm + Erläuterungen>*
-
-### *&lt;Infrastrukturelement 2>*
-
-*&lt;Diagramm + Erläuterungen>*
-
-…
-
-### *&lt;Infrastrukturelement n>*
-
-*&lt;Diagramm + Erläuterungen>*
-
-# Querschnittliche Konzepte
-
-**Inhalt**
-
-Dieser Abschnitt beschreibt übergreifende, prinzipielle Regelungen und
-Lösungsansätze, die an mehreren Stellen (=*querschnittlich*) relevant
-sind.
-
-Solche Konzepte betreffen oft mehrere Bausteine. Dazu können vielerlei
-Themen gehören, beispielsweise:
-
--   Modelle, insbesondere fachliche Modelle
-
--   Architektur- oder Entwurfsmuster
-
--   Regeln für den konkreten Einsatz von Technologien
-
--   prinzipielle — meist technische — Festlegungen übergreifender Art
-
--   Implementierungsregeln
+<div class="formalpara-title">
 
 **Motivation**
 
-Konzepte bilden die Grundlage für *konzeptionelle Integrität*
-(Konsistenz, Homogenität) der Architektur und damit eine wesentliche
-Grundlage für die innere Qualität Ihrer Systeme.
+</div>
 
-Manche dieser Themen lassen sich nur schwer als Baustein in der
-Architektur unterbringen (z.B. das Thema „Sicherheit“).
+Software does not run without hardware. This underlying infrastructure
+can and will influence a system and/or some cross-cutting concepts.
+Therefore, there is a need to know the infrastructure.
+
+Maybe a highest level deployment diagram is already contained in section
+3.2. as technical context with your own infrastructure as ONE black box.
+In this section one can zoom into this black box using additional
+deployment diagrams:
+
+-   UML offers deployment diagrams to express that view. Use it,
+    probably with nested diagrams, when your infrastructure is more
+    complex.
+
+-   When your (hardware) stakeholders prefer other kinds of diagrams
+    rather than a deployment diagram, let them use any kind that is able
+    to show nodes and channels of the infrastructure.
+
+See [Deployment View](https://docs.arc42.org/section-7/) in the arc42
+documentation.
+
+## Infrastructure Level 1
+
+Describe (usually in a combination of diagrams, tables, and text):
+
+-   distribution of a system to multiple locations, environments,
+    computers, processors, .., as well as physical connections between
+    them
+
+-   important justifications or motivations for this deployment
+    structure
+
+-   quality and/or performance features of this infrastructure
+
+-   mapping of software artifacts to elements of this infrastructure
+
+For multiple environments or alternative deployments please copy and
+adapt this section of arc42 for all relevant environments.
+
+***\<Overview Diagram>***
+
+Motivation  
+*\<explanation in text form>*
+
+Quality and/or Performance Features  
+*\<explanation in text form>*
+
+Mapping of Building Blocks to Infrastructure  
+*\<description of the mapping>*
+
+## Infrastructure Level 2
+
+Here you can include the internal structure of (some) infrastructure
+elements from level 1.
+
+Please copy the structure from level 1 for each selected element.
+
+### *\<Infrastructure Element 1>*
+
+*\<diagram + explanation>*
+
+### *\<Infrastructure Element 2>*
+
+*\<diagram + explanation>*
+
+…
+
+### *\<Infrastructure Element n>*
+
+*\<diagram + explanation>*
+
+# Cross-cutting Concepts
+
+<div class="formalpara-title">
+
+**Content**
+
+</div>
+
+This section describes overall, principal regulations and solution ideas
+that are relevant in multiple parts (= cross-cutting) of your system.
+Such concepts are often related to multiple building blocks. They can
+include many different topics, such as
+
+-   models, especially domain models
+
+-   architecture or design patterns
+
+-   rules for using specific technology
+
+-   principal, often technical decisions of an overarching (=
+    cross-cutting) nature
+
+-   implementation rules
+
+<div class="formalpara-title">
+
+**Motivation**
+
+</div>
+
+Concepts form the basis for *conceptual integrity* (consistency,
+homogeneity) of the architecture. Thus, they are an important
+contribution to achieve inner qualities of your system.
+
+Some of these concepts cannot be assigned to individual building blocks,
+e.g. security or safety.
+
+<div class="formalpara-title">
 
 **Form**
 
-Kann vielfältig sein:
+</div>
 
--   Konzeptpapiere mit beliebiger Gliederung,
+The form can be varied:
 
--   übergreifende Modelle/Szenarien mit Notationen, die Sie auch in den
-    Architektursichten nutzen,
+-   concept papers with any kind of structure
 
--   beispielhafte Implementierung speziell für technische Konzepte,
+-   cross-cutting model excerpts or scenarios using notations of the
+    architecture views
 
--   Verweise auf „übliche“ Nutzung von Standard-Frameworks
-    (beispielsweise die Nutzung von Hibernate als Object/Relational
-    Mapper).
+-   sample implementations, especially for technical concepts
 
-**Struktur**
+-   reference to typical usage of standard frameworks (e.g. using
+    Hibernate for object/relational mapping)
 
-Eine mögliche (nicht aber notwendige!) Untergliederung dieses
-Abschnittes könnte wie folgt aussehen (wobei die Zuordnung von Themen zu
-den Gruppen nicht immer eindeutig ist):
+<div class="formalpara-title">
 
--   Fachliche Konzepte
+**Structure**
 
--   User Experience (UX)
+</div>
 
--   Sicherheitskonzepte (Safety und Security)
+A potential (but not mandatory) structure for this section could be:
 
--   Architektur- und Entwurfsmuster
+-   Domain concepts
 
--   Unter-der-Haube
+-   User Experience concepts (UX)
 
--   Entwicklungskonzepte
+-   Safety and security concepts
 
--   Betriebskonzepte
+-   Architecture and design patterns
+
+-   "Under-the-hood"
+
+-   development concepts
+
+-   operational concepts
+
+Note: it might be difficult to assign individual concepts to one
+specific topic on this list.
 
 ![Possible topics for crosscutting
-concepts](images/08-concepts-DE.drawio.png)
+concepts](images/08-concepts-EN.drawio.png)
 
-Siehe [Querschnittliche Konzepte](https://docs.arc42.org/section-8/) in
-der online-Dokumentation (auf Englisch).
+See [Concepts](https://docs.arc42.org/section-8/) in the arc42
+documentation.
 
-## *&lt;Konzept 1>*
+## *\<Concept 1>*
 
-*&lt;Erklärung>*
+*\<explanation>*
 
-## *&lt;Konzept 2>*
+## *\<Concept 2>*
 
-*&lt;Erklärung>*
+*\<explanation>*
 
 …
 
-## *&lt;Konzept n>*
+## *\<Concept n>*
 
-*&lt;Erklärung>*
+*\<explanation>*
 
-# Architekturentscheidungen
+# Architecture Decisions
 
-**Inhalt**
+<div class="formalpara-title">
 
-Wichtige, teure, große oder riskante Architektur- oder
-Entwurfsentscheidungen inklusive der jeweiligen Begründungen. Mit
-"Entscheidungen" meinen wir hier die Auswahl einer von mehreren
-Alternativen unter vorgegebenen Kriterien.
+**Contents**
 
-Wägen Sie ab, inwiefern Sie Entscheidungen hier zentral beschreiben,
-oder wo eine lokale Beschreibung (z.B. in der Whitebox-Sicht von
-Bausteinen) sinnvoller ist. Vermeiden Sie Redundanz. Verweisen Sie evtl.
-auf Abschnitt 4, wo schon grundlegende strategische Entscheidungen
-beschrieben wurden.
+</div>
+
+Important, expensive, large scale or risky architecture decisions
+including rationales. With "decisions" we mean selecting one alternative
+based on given criteria.
+
+Please use your judgement to decide whether an architectural decision
+should be documented here in this central section or whether you better
+document it locally (e.g. within the white box template of one building
+block).
+
+Avoid redundancy. Refer to section 4, where you already captured the
+most important decisions of your architecture.
+
+<div class="formalpara-title">
 
 **Motivation**
 
-Stakeholder des Systems sollten wichtige Entscheidungen verstehen und
-nachvollziehen können.
+</div>
+
+Stakeholders of your system should be able to comprehend and retrace
+your decisions.
+
+<div class="formalpara-title">
 
 **Form**
 
-Verschiedene Möglichkeiten:
+</div>
+
+Various options:
 
 -   ADR ([Documenting Architecture
     Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions))
-    für jede wichtige Entscheidung
+    for every important decision
 
--   Liste oder Tabelle, nach Wichtigkeit und Tragweite der
-    Entscheidungen geordnet
+-   List or table, ordered by importance and consequences or:
 
--   ausführlicher in Form einzelner Unterkapitel je Entscheidung
+-   more detailed in form of separate sections per decision
 
-Siehe [Architekturentscheidungen](https://docs.arc42.org/section-9/) in
-der arc42 Dokumentation (auf Englisch!). Dort finden Sie Links und
-Beispiele zum Thema ADR.
+See [Architecture Decisions](https://docs.arc42.org/section-9/) in the
+arc42 documentation. There you will find links and examples about ADR.
 
-# Qualitätsanforderungen
+# Quality Requirements
 
-**Inhalt**
+<div class="formalpara-title">
 
-Dieser Abschnitt enthält möglichst alle Qualitätsanforderungen als
-Qualitätsbaum mit Szenarien. Die wichtigsten davon haben Sie bereits in
-Abschnitt 1.2 (Qualitätsziele) hervorgehoben.
+**Content**
 
-Nehmen Sie hier auch Qualitätsanforderungen geringerer Priorität auf,
-deren Nichteinhaltung oder -erreichung geringe Risiken birgt.
+</div>
 
-**Motivation**
+This section contains all quality requirements as quality tree with
+scenarios. The most important ones have already been described in
+section 1.2. (quality goals)
 
-Weil Qualitätsanforderungen die Architekturentscheidungen oft maßgeblich
-beeinflussen, sollten Sie die für Ihre Stakeholder relevanten
-Qualitätsanforderungen kennen, möglichst konkret und operationalisiert.
+Here you can also capture quality requirements with lesser priority,
+which will not create high risks when they are not fully achieved.
 
-**Weiterführende Informationen**
-
-Siehe [Qualitätsanforderungen](https://docs.arc42.org/section-10/) in
-der online-Dokumentation (auf Englisch!).
-
-## Qualitätsbaum
-
-**Inhalt**
-
-Der Qualitätsbaum (à la ATAM) mit Qualitätsszenarien an den Blättern.
+<div class="formalpara-title">
 
 **Motivation**
 
-Die mit Prioritäten versehene Baumstruktur gibt Überblick über
-die — oftmals zahlreichen — Qualitätsanforderungen.
+</div>
 
--   Baumartige Verfeinerung des Begriffes „Qualität“, mit „Qualität“
-    oder „Nützlichkeit“ als Wurzel.
+Since quality requirements will have a lot of influence on architectural
+decisions you should know for every stakeholder what is really important
+to them, concrete and measurable.
 
--   Mindmap mit Qualitätsoberbegriffen als Hauptzweige
+See [Quality Requirements](https://docs.arc42.org/section-10/) in the
+arc42 documentation.
 
-In jedem Fall sollten Sie hier Verweise auf die Qualitätsszenarien des
-folgenden Abschnittes aufnehmen.
+## Quality Tree
 
-## Qualitätsszenarien
+<div class="formalpara-title">
 
-**Inhalt**
+**Content**
 
-Konkretisierung der (in der Praxis oftmals vagen oder impliziten)
-Qualitätsanforderungen durch (Qualitäts-)Szenarien.
+</div>
 
-Diese Szenarien beschreiben, was beim Eintreffen eines Stimulus auf ein
-System in bestimmten Situationen geschieht.
+The quality tree (as defined in ATAM – Architecture Tradeoff Analysis
+Method) with quality/evaluation scenarios as leafs.
 
-Wesentlich sind zwei Arten von Szenarien:
-
--   Nutzungsszenarien (auch bekannt als Anwendungs- oder
-    Anwendungsfallszenarien) beschreiben, wie das System zur Laufzeit
-    auf einen bestimmten Auslöser reagieren soll. Hierunter fallen auch
-    Szenarien zur Beschreibung von Effizienz oder Performance. Beispiel:
-    Das System beantwortet eine Benutzeranfrage innerhalb einer Sekunde.
-
--   Änderungsszenarien beschreiben eine Modifikation des Systems oder
-    seiner unmittelbaren Umgebung. Beispiel: Eine zusätzliche
-    Funktionalität wird implementiert oder die Anforderung an ein
-    Qualitätsmerkmal ändert sich.
+<div class="formalpara-title">
 
 **Motivation**
 
-Szenarien operationalisieren Qualitätsanforderungen und machen deren
-Erfüllung mess- oder entscheidbar.
+</div>
 
-Insbesondere wenn Sie die Qualität Ihrer Architektur mit Methoden wie
-ATAM überprüfen wollen, bedürfen die in Abschnitt 1.2 genannten
-Qualitätsziele einer weiteren Präzisierung bis auf die Ebene von
-diskutierbaren und nachprüfbaren Szenarien.
+The tree structure with priorities provides an overview for a sometimes
+large number of quality requirements.
+
+<div class="formalpara-title">
 
 **Form**
 
-Entweder tabellarisch oder als Freitext.
+</div>
 
-# Risiken und technische Schulden
+The quality tree is a high-level overview of the quality goals and
+requirements:
 
-**Inhalt**
+-   tree-like refinement of the term "quality". Use "quality" or
+    "usefulness" as a root
 
-Eine nach Prioritäten geordnete Liste der erkannten Architekturrisiken
-und/oder technischen Schulden.
+-   a mind map with quality categories as main branches
 
-> Risikomanagement ist Projektmanagement für Erwachsene.
->
-> —  Tim Lister Atlantic Systems Guild
+In any case the tree should include links to the scenarios of the
+following section.
 
-Unter diesem Motto sollten Sie Architekturrisiken und/oder technische
-Schulden gezielt ermitteln, bewerten und Ihren Management-Stakeholdern
-(z.B. Projektleitung, Product-Owner) transparent machen.
+## Quality Scenarios
 
-**Form**
+<div class="formalpara-title">
 
-Liste oder Tabelle von Risiken und/oder technischen Schulden, eventuell
-mit vorgeschlagenen Maßnahmen zur Risikovermeidung, Risikominimierung
-oder dem Abbau der technischen Schulden.
+**Contents**
 
-Siehe [Risiken und technische
-Schulden](https://docs.arc42.org/section-11/) in der
-online-Dokumentation (auf Englisch!).
+</div>
 
-# Glossar
+Concretization of (sometimes vague or implicit) quality requirements
+using (quality) scenarios.
 
-**Inhalt**
+These scenarios describe what should happen when a stimulus arrives at
+the system.
 
-Die wesentlichen fachlichen und technischen Begriffe, die Stakeholder im
-Zusammenhang mit dem System verwenden.
+For architects, two kinds of scenarios are important:
 
-Nutzen Sie das Glossar ebenfalls als Übersetzungsreferenz, falls Sie in
-mehrsprachigen Teams arbeiten.
+-   Usage scenarios (also called application scenarios or use case
+    scenarios) describe the system’s runtime reaction to a certain
+    stimulus. This also includes scenarios that describe the system’s
+    efficiency or performance. Example: The system reacts to a user’s
+    request within one second.
+
+-   Change scenarios describe a modification of the system or of its
+    immediate environment. Example: Additional functionality is
+    implemented or requirements for a quality attribute change.
+
+<div class="formalpara-title">
 
 **Motivation**
 
-Sie sollten relevante Begriffe klar definieren, so dass alle Beteiligten
+</div>
 
--   diese Begriffe identisch verstehen, und
+Scenarios make quality requirements concrete and allow to more easily
+measure or decide whether they are fulfilled.
 
--   vermeiden, mehrere Begriffe für die gleiche Sache zu haben.
+Especially when you want to assess your architecture using methods like
+ATAM you need to describe your quality goals (from section 1.2) more
+precisely down to a level of scenarios that can be discussed and
+evaluated.
 
-Zweispaltige Tabelle mit &lt;Begriff> und &lt;Definition>.
+<div class="formalpara-title">
 
-Eventuell weitere Spalten mit Übersetzungen, falls notwendig.
+**Form**
 
-Siehe [Glossar](https://docs.arc42.org/section-12/) in der
-online-Dokumentation (auf Englisch!).
+</div>
 
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 66%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Begriff</th>
-<th style="text-align: left;">Definition</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><p><em>&lt;Begriff-1&gt;</em></p></td>
-<td style="text-align: left;"><p><em>&lt;Definition-1&gt;</em></p></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><p><em>&lt;Begriff-2</em></p></td>
-<td style="text-align: left;"><p><em>&lt;Definition-2&gt;</em></p></td>
-</tr>
-</tbody>
-</table>
+Tabular or free form text.
+
+# Risks and Technical Debts
+
+<div class="formalpara-title">
+
+**Contents**
+
+</div>
+
+A list of identified technical risks or technical debts, ordered by
+priority
+
+<div class="formalpara-title">
+
+**Motivation**
+
+</div>
+
+“Risk management is project management for grown-ups” (Tim Lister,
+Atlantic Systems Guild.)
+
+This should be your motto for systematic detection and evaluation of
+risks and technical debts in the architecture, which will be needed by
+management stakeholders (e.g. project managers, product owners) as part
+of the overall risk analysis and measurement planning.
+
+<div class="formalpara-title">
+
+**Form**
+
+</div>
+
+List of risks and/or technical debts, probably including suggested
+measures to minimize, mitigate or avoid risks or reduce technical debts.
+
+See [Risks and Technical Debt](https://docs.arc42.org/section-11/) in
+the arc42 documentation.
+
+# Glossary
+
+<div class="formalpara-title">
+
+**Contents**
+
+</div>
+
+The most important domain and technical terms that your stakeholders use
+when discussing the system.
+
+You can also see the glossary as source for translations if you work in
+multi-language teams.
+
+<div class="formalpara-title">
+
+**Motivation**
+
+</div>
+
+You should clearly define your terms, so that all stakeholders
+
+-   have an identical understanding of these terms
+
+-   do not use synonyms and homonyms
+
+A table with columns \<Term> and \<Definition>.
+
+Potentially more columns in case you need translations.
+
+See [Glossary](https://docs.arc42.org/section-12/) in the arc42
+documentation.
+
+| Term        | Definition        |
+|-------------|-------------------|
+| *\<Term-1>* | *\<definition-1>* |
+| *\<Term-2>* | *\<definition-2>* |
